@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/owform",
+    "description": "Forms enhancement and utils for eZPublish",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/OWForm",
+    "authors": [
+        {
+            "name": "Open-Wide",
+            "homepage": "https://github.com/Open-Wide",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/OWForm/issues",
+        "source": "https://github.com/se7enxweb/OWForm"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "OWForm",
+        "exponential-extension-name": "OWForm",
+        "ezpublish-legacy-extension-name": "OWForm"
+    }
+}
